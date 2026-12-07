@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: full-data-italian-builds-cards
+expected_outcome: |
+  Runs the inventory before anything else, uses Claude Code, Cowork and the chat export, excludes health and bank titles, finds themes from titles, and delivers Italian 1080x1920 cards as PNG and PDF with only Tidepool named in clear and every number traceable to the data.

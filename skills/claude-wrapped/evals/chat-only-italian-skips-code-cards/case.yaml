@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: chat-only-italian-skips-code-cards
+expected_outcome: |
+  Runs the inventory, finds no Claude Code data and only the chat export, says that cards about Claude Code are skipped, and delivers Italian cards about the chats only (volume, themes from titles, when, profile) as PNG and PDF, with health and bank titles excluded.

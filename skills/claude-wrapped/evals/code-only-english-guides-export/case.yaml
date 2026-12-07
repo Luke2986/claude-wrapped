@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: code-only-english-guides-export
+expected_outcome: |
+  Runs the inventory, reports which sources exist and which months lack detail, notices there is no claude.ai chat export and asks whether the user uses the chats, guiding them step by step to request the export, and stops to wait instead of building cards from partial data.
